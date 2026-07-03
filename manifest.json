@@ -1,0 +1,10 @@
+{
+	"id": "terminal-claude",
+	"name": "Open Terminal + Claude",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Ouvre un terminal dans le dossier courant (clic droit) et lance Claude Code automatiquement. Multi-OS (Windows/macOS/Linux).",
+	"author": "François-Xavier Guillois",
+	"authorUrl": "",
+	"isDesktopOnly": true
+}

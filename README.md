@@ -16,6 +16,15 @@ Multi-OS : Windows, macOS et Linux.
 
 ## Installation
 
+### Via BRAT (recommandé pendant la bêta)
+
+Ce plugin n'est pas encore soumis au catalogue officiel des plugins communautaires. En attendant, installe-le via [BRAT](https://github.com/TfTHacker/obsidian42-brat) :
+
+1. Installe le plugin communautaire **BRAT** (Obsidian42 - BRAT) depuis Réglages → Plugins tiers → Parcourir.
+2. Réglages → BRAT → **Add beta plugin**.
+3. Renseigne `https://github.com/RebelliousSmile/obsidian-terminal-claude`, laisse "Enable after installing the plugin" coché, puis **Add plugin**.
+4. Le plugin s'installe et s'active automatiquement. Avec "Auto-update plugins at startup" activé dans BRAT, les nouvelles releases sont récupérées automatiquement.
+
 ### Manuelle
 
 1. Télécharge `main.js`, `manifest.json` (et `styles.css` s'il existe) depuis la [dernière release](https://github.com/RebelliousSmile/obsidian-terminal-claude/releases).
